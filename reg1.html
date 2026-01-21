@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .form-container {
+            width: 450px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            background-color: #00bcd4; /* cyan blue */
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 8px;
+            border: 1px solid #ffffff;
+            text-align: left;
+        }
+
+        th {
+            width: 40%;
+            color: #000;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 6px;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Registration Form</h2>
+
+    <form>
+        <table>
+            <tr>
+                <th>Name</th>
+                <td><input type="text" name="name" required></td>
+            </tr>
+
+            <tr>
+                <th>Contact Number</th>
+                <td><input type="number" name="contact" required></td>
+            </tr>
+
+            <tr>
+                <th>Gender</th>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <th>Address</th>
+                <td><textarea rows="3"></textarea></td>
+            </tr>
+
+            <tr>
+                <th>Hobbies</th>
+                <td>
+                    <input type="radio" name="hobby"> Reading
+                    <input type="radio" name="hobby"> Sports
+                    <input type="radio" name="hobby"> Music
+                </td>
+            </tr>
+
+            <tr>
+                <th>Skillset</th>
+                <td><input type="text" name="skillset"></td>
+            </tr>
+
+            <tr>
+                <th>Qualification</th>
+                <td>
+                    <select>
+                        <option>Select Qualification</option>
+                        <option>High School</option>
+                        <option>Diploma</option>
+                        <option>Graduate</option>
+                        <option>Post Graduate</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <th>District</th>
+                <td>
+                    <select>
+                        <option>Select District</option>
+                        <option>District A</option>
+                        <option>District B</option>
+                        <option>District C</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" class="buttons">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+</body>
+</html>
+
